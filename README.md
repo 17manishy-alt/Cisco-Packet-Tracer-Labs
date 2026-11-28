@@ -38,6 +38,12 @@ Cisco-Packet-Tracer-Labs/
 │
 ├── Multi-Area OSPF Network Implementation
 |
+├── Interanl Network Routing using Multi-Area OSPF
+|
+├── RIP(Routing Information Protocal) - Practical
+|
+├──VLAN---(Virtual Local Area Network)
+|
 └── README.md
 
 💡 Learning Approach
